@@ -1,4 +1,5 @@
 =Control Codes=
+Control code behavior may or may not be shared between the two games.
 ==Panel de Pon==
 ===Identified===
 <table>
