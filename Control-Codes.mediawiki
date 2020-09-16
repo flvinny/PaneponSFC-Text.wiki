@@ -1,0 +1,249 @@
+=Control Codes=
+==Panel de Pon==
+===Identified===
+<table>
+<thead>
+  <tr>
+    <th colspan="2">Control Code</th>
+    <th colspan="2">Arguments</th>
+    <th rowspan="2">Notes</th>
+  </tr>
+  <tr>
+    <td>Label</td>
+    <td>Hex</td>
+    <td>Nº of arg.</td>
+    <td>Labels</td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>&lt;sleep1&gt;</td>
+    <td>0xF7</td>
+    <td colspan="2" rowspan="3">none</td>
+    <td>sleep for ??? frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep2&gt;</td>
+    <td>0xF8</td>
+    <td>sleep for ??? frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep3&gt;</td>
+    <td>0xF9</td>
+    <td>sleep for ??? frames</td>
+  </tr>
+  <tr>
+    <td>&lt;clear&gt;</td>
+    <td>0xF5</td>
+    <td colspan="2">none</td>
+    <td>clears the textbox</td>
+  </tr>
+  <tr>
+    <td>&lt;indent&gt;</td>
+    <td>0xFC</td>
+    <td>1</td>
+    <td>width</td>
+    <td>indent by value indicated on argument</td>
+  </tr>
+  <tr>
+    <td>&lt;textbox&gt;</td>
+    <td>0xFA</td>
+    <td>4</td>
+    <td>X, Y, X2, Y2</td>
+    <td>creates a text box using arguments for position and size (used in bios)</td>
+  </tr>
+  <tr>
+    <td>&lt;speed&gt;</td>
+    <td>0xF3</td>
+    <td>1</td>
+    <td>speed</td>
+    <td>text speed</td>
+  </tr>
+  <tr>
+    <td>&lt;color&gt;</td>
+    <td>0xFE</td>
+    <td>2</td>
+    <td>foreground, background</td>
+    <td>text color</td>
+  </tr>
+  <tr>
+    <td>&lt;end&gt;</td>
+    <td>0xFF</td>
+    <td colspan="2">none</td>
+    <td>end line</td>
+  </tr>
+</tbody>
+</table>
+
+===Unidentified===
+<table>
+<thead>
+  <tr>
+    <th colspan="2">Control Code</th>
+    <th>Arguments</th>
+    <th rowspan="2">Notes</th>
+  </tr>
+  <tr>
+    <td>Label</td>
+    <td>Hex</td>
+    <td>Nº of arg.</td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>&lt;unknown1&gt;</td>
+    <td>0xF1</td>
+    <td>3</td>
+    <td rowspan="2">none</td>
+  </tr>
+  <tr>
+    <td>&lt;unknown2&gt;</td>
+    <td>0xF2</td>
+    <td>3</td>
+  </tr>
+</tbody>
+</table>
+
+==Tetris Attack==
+===Identified===
+<table>
+<thead>
+  <tr>
+    <th colspan="2">Control Code</th>
+    <th colspan="2">Arguments</th>
+    <th rowspan="2">Notes</th>
+  </tr>
+  <tr>
+    <td>Label</td>
+    <td>Hex</td>
+    <td>Nº of arg.</td>
+    <td>Labels</td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>&lt;table&gt;</td>
+    <td>0xC8</td>
+    <td>1</td>
+    <td>table</td>
+    <td>Sets character table/encoding being used according to argument</td>
+  </tr>
+  <tr>
+    <td>&lt;waitinput&gt;</td>
+    <td>0xE0</td>
+    <td colspan="2" rowspan="7">none</td>
+    <td>wait for an input from the player (used in VS. Mode and Line Clear iirc?)</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep1&gt;</td>
+    <td>0xE1</td>
+    <td>sleep for 603 frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep2&gt;</td>
+    <td>0xE2</td>
+    <td>sleep for 303 frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep3&gt;</td>
+    <td>0xE3</td>
+    <td>sleep for 123 frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep4&gt;</td>
+    <td>0xE4</td>
+    <td>sleep for 63 frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep5&gt;</td>
+    <td>0xE5</td>
+    <td>sleep for 33 frames</td>
+  </tr>
+  <tr>
+    <td>&lt;sleep6&gt;</td>
+    <td>0xE6</td>
+    <td>sleep for 13 frames</td>
+  </tr>
+  <tr>
+    <td>&lt;setspacewidth&gt;</td>
+    <td>0xF4</td>
+    <td>1</td>
+    <td>width</td>
+    <td>sets width of the space character (" ", 0xF2) to argument</td>
+  </tr>
+  <tr>
+    <td>&lt;clear&gt;</td>
+    <td>0xF5</td>
+    <td colspan="2">none</td>
+    <td>clears the textbox</td>
+  </tr>
+  <tr>
+    <td>&lt;indent&gt;</td>
+    <td>0xF6</td>
+    <td>1</td>
+    <td>width</td>
+    <td>indent by value indicated on argument</td>
+  </tr>
+  <tr>
+    <td>&lt;textbox&gt;</td>
+    <td>0xF8</td>
+    <td>4</td>
+    <td>X, Y, X2, Y2</td>
+    <td>creates a text box using arguments for position and size (used in bios)</td>
+  </tr>
+  <tr>
+    <td>&lt;speed&gt;</td>
+    <td>0xF9</td>
+    <td>1</td>
+    <td>speed</td>
+    <td>text speed</td>
+  </tr>
+  <tr>
+    <td>&lt;color&gt;</td>
+    <td>0xFB</td>
+    <td>1</td>
+    <td>color</td>
+    <td>text color</td>
+  </tr>
+  <tr>
+    <td>&lt;playnextstep&gt;</td>
+    <td>0xFE</td>
+    <td colspan="2" rowspan="2">none</td>
+    <td>Play next animation on VS. Mode overworld</td>
+  </tr>
+  <tr>
+    <td>&lt;end&gt;</td>
+    <td>0xFF</td>
+    <td>end line</td>
+  </tr>
+</tbody>
+</table>
+
+===Not yet identified===
+<table>
+<thead>
+  <tr>
+    <th colspan="2">Control Code</th>
+    <th>Arguments</th>
+    <th rowspan="2">Notes</th>
+  </tr>
+  <tr>
+    <td>Label</td>
+    <td>Hex</td>
+    <td>Nº of arg.</td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>&lt;unknown1&gt;</td>
+    <td>0xD3</td>
+    <td>3</td>
+    <td rowspan="2">none</td>
+  </tr>
+  <tr>
+    <td>&lt;unknown2&gt;</td>
+    <td>0xEF</td>
+    <td>1</td>
+  </tr>
+</tbody>
+</table>
