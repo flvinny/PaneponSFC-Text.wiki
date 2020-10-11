@@ -126,8 +126,8 @@ Control code behavior may or may not be shared between the two games.
     <td>&lt;table&gt;</td>
     <td>0xC8</td>
     <td>1</td>
-    <td>table</td>
-    <td>Sets character table/encoding being used according to argument</td>
+    <td>n</td>
+    <td>Offsets character table/encoding being used by <code>16 * n</code></td>
   </tr>
   <tr>
     <td>&lt;waitinput&gt;</td>
